@@ -1156,6 +1156,26 @@ input, textarea, select { font-family: var(--font-sans); }
 @media (min-width: 640px) { .legal-cards-grid { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1024px) { .legal-cards-grid { grid-template-columns: repeat(4, 1fr); } }
 
+#page-legal .page-desc { margin: 0 auto 24px; }
+#legalInquiry .inquiry-head { max-width: 640px; margin-bottom: 32px; }
+.legal-notice {
+    max-width: 640px;
+    margin: 20px auto 0;
+    padding: 16px 20px;
+    border-left: 3px solid var(--color-violet-500);
+    border-radius: var(--radius-sm);
+    background: var(--color-violet-light);
+    color: var(--color-text);
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    text-align: left;
+}
+#page-legal .page-hero .legal-notice { margin: 0 auto 32px; }
+#legal-limits { max-width: none; }
+#page-legal .legal-p, #page-legal .value-p { font-size: 0.9375rem; color: #475569; font-weight: 400; }
+#legalInquiry .form-group { min-width: 0; }
+#legalInquiry .form-grid-2:has(#legal-area) { grid-template-columns: 1fr; }
+
 .legal-card {
     padding: 32px;
     border-radius: 24px;
