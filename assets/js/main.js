@@ -70,7 +70,7 @@
 })();
 
 /* ============================================================
-   METROCART BUSINESS SERVICES — Main JS v1.1.3
+   Metrocart UK Ltd — Main JS v1.1.3
    SPA navigation with cookie persistence for refresh support.
 ============================================================ */
 (function () {
@@ -623,23 +623,23 @@
     function updatePageMetadata(page) {
         var metadata={
             portal: {
-                title:'Metrocart Business Services | Choose a Division',
-                description:'Choose Metrocart food distribution, business consultancy, or legal support services.'
+                title:'Metrocart UK Ltd | Choose a Division',
+                description:'Choose Metrocart UK Ltd food distribution, business consultancy, or legal support services.'
             },
             food: {
-                title:'B2B Ethnic Food Distribution | Metrocart',
-                description:'Explore Metrocart’s UK trade food distribution service for retailers, wholesalers, and food-service operators.'
+                title:'B2B Ethnic Food Distribution | Metrocart UK Ltd',
+                description:'Explore Metrocart UK Ltd’s UK trade food distribution service for retailers, wholesalers, and food-service operators.'
             },
             products: {
-                title:'Wholesale Ethnic Food Catalogue | Metrocart',
-                description:'Browse Metrocart’s frozen, dates, and ambient grocery catalogue for UK trade customers.'
+                title:'Wholesale Ethnic Food Catalogue | Metrocart UK Ltd',
+                description:'Browse Metrocart UK Ltd’s frozen, dates, and ambient grocery catalogue for UK trade customers.'
             },
             consultancy: {
-                title:'Business Consultancy Services | Metrocart',
+                title:'Business Consultancy Services | Metrocart UK Ltd',
                 description:'Practical business consultancy for market expansion, operating systems, supply networks, and commercial growth.'
             },
             legal: {
-                title:'Business Legal Support Services | Metrocart',
+                title:'Business Legal Support Services | Metrocart UK Ltd',
                 description:'Coordinated business legal support for company setup, contracts, compliance, and brand protection.'
             }
         };
@@ -691,7 +691,7 @@
         var button=form.querySelector('[type="submit"]');
 
         if (!mcData.formKey || mcData.formKey.indexOf('YOUR_')===0) {
-            if (window.console) console.warn('Metrocart: Web3Forms access key is not configured in index.html (mcFormKey).');
+            if (window.console) console.warn('Metrocart UK Ltd: Web3Forms access key is not configured in index.html (mcFormKey).');
             showFormError(false);
             return;
         }
@@ -699,7 +699,7 @@
         var data=new FormData(form);
         data.append('access_key', mcData.formKey);
         data.append('subject', 'Website: '+title+' from '+(data.get('company')||data.get('name')));
-        data.append('from_name', 'Metrocart website');
+        data.append('from_name', 'Metrocart UK Ltd website');
 
         var buttonText=button.innerHTML;
         form.dataset.sending='1';
